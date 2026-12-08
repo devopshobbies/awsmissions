@@ -1,0 +1,13 @@
+services:
+  web:
+    build: .
+    image: awsmissions-web
+    container_name: awsmissions-web
+    # Host networking keeps `localhost:4566` (LocalStack) and the UI on 127.0.0.1 exactly as the mission scripts expect.
+    network_mode: host
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - awsmissions-data:/data
+
+volumes:
+  awsmissions-data:
