@@ -1,0 +1,8 @@
+.git
+.venv
+.sandboxes
+certificates
+progress.json
+__pycache__
+*.pyc
+*.zip
